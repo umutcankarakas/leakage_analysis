@@ -1,0 +1,25 @@
+# Core fairness & data
+fairlearn
+aif360
+aequitas
+ucimlrepo
+
+# Preprocessing (optional; may require separate install)
+# BlackBoxAuditing
+# themis_ml
+
+# ML & evaluation
+numpy
+pandas
+scikit-learn
+xgboost
+shap
+
+# Statistics & plotting
+scipy
+matplotlib
+seaborn
+scikit-posthocs
+
+# Optional (for some environments)
+rpy2
